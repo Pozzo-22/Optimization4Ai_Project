@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="433cbcc9-475d-47eb-b798-1cbf65d5af00" name="Changes" comment="Notebook with the project.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_notebook_AL.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/project_notebook_AL.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,23 +34,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0000000210515363" />
-      <entry key="M5" value="1.0024854884364738" />
-      <entry key="M10" value="1.1220804802807458" />
-      <entry key="M15" value="1.4471476452152379" />
-      <entry key="M30" value="2.6378944027052036" />
-      <entry key="H1" value="4.134835556026335" />
-      <entry key="H2" value="5.336926412396254" />
-      <entry key="H4" value="6.101130254770135" />
-      <entry key="D1" value="6.8398775956054125" />
-      <entry key="W1" value="6.976859328986093" />
+      <entry key="MS100" value="1.8266099695985099" />
+      <entry key="MS500" value="3.1930484528948586" />
+      <entry key="S2" value="3.919756464199184" />
+      <entry key="S5" value="4.817061285075707" />
+      <entry key="S10" value="5.606556636956827" />
+      <entry key="S30" value="6.44416537149897" />
+      <entry key="S60" value="6.708701971420234" />
+      <entry key="M2" value="6.850837933994841" />
+      <entry key="M5" value="6.941904853002211" />
+      <entry key="M10" value="7.090429951518607" />
+      <entry key="M15" value="7.423809878438803" />
+      <entry key="M30" value="8.622164148596536" />
+      <entry key="H1" value="10.1244208419918" />
+      <entry key="H2" value="11.33069535863905" />
+      <entry key="H4" value="12.097689299652655" />
+      <entry key="D1" value="12.839251667297113" />
+      <entry key="W1" value="12.976768521604422" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -71,23 +72,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.985410770054654E-4" />
-      <entry key="MS500" value="0.2185446551025933" />
-      <entry key="S2" value="0.6837306478985183" />
-      <entry key="S5" value="0.8589225780250672" />
-      <entry key="S10" value="0.9267807604957427" />
-      <entry key="S30" value="0.97497243331948" />
-      <entry key="S60" value="0.9874069238766153" />
-      <entry key="M2" value="0.9936835335103507" />
-      <entry key="M5" value="0.9999312431212352" />
-      <entry key="M10" value="1.1202496124103158" />
-      <entry key="M15" value="1.4449223996511114" />
-      <entry key="M30" value="2.63493842026765" />
-      <entry key="H1" value="4.132197437304008" />
-      <entry key="H2" value="5.33514123452991" />
-      <entry key="H4" value="6.100089452737074" />
-      <entry key="D1" value="6.839680244173168" />
-      <entry key="W1" value="6.976830503174267" />
+      <entry key="MS100" value="1.7565662015887407" />
+      <entry key="MS500" value="3.1402159816257713" />
+      <entry key="S2" value="3.87855709780308" />
+      <entry key="S5" value="4.749540727224861" />
+      <entry key="S10" value="5.546491221771704" />
+      <entry key="S30" value="6.414333032471441" />
+      <entry key="S60" value="6.692200063682037" />
+      <entry key="M2" value="6.8421579925077936" />
+      <entry key="M5" value="6.938303095572072" />
+      <entry key="M10" value="7.088063346101537" />
+      <entry key="M15" value="7.421229101649682" />
+      <entry key="M30" value="8.619032358839638" />
+      <entry key="H1" value="10.121694149710171" />
+      <entry key="H2" value="11.32886513653488" />
+      <entry key="H4" value="12.09662565090836" />
+      <entry key="D1" value="12.83905044717178" />
+      <entry key="W1" value="12.976739141387991" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -119,6 +120,7 @@
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
 }</component>
@@ -201,7 +203,19 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
@@ -210,5 +224,9 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Notebook with the project." />
     <option name="LAST_COMMIT_MESSAGE" value="Notebook with the project." />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
