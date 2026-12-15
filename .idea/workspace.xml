@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="433cbcc9-475d-47eb-b798-1cbf65d5af00" name="Changes" comment="Commit with adding the linear reduction of the Inertia and adjustment of the PSO class fields.">
+      <change beforePath="$PROJECT_DIR$/.idea/Optimization4Ai_Project.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Optimization4Ai_Project.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project_notebook_AL.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/project_notebook_AL.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,73 +24,73 @@
     &quot;assignee&quot;: &quot;Pozzo-22&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Pozzo-22/Optimization4Ai_Project.git&quot;,
-    &quot;accountId&quot;: &quot;e6946e31-a802-4621-9345-3ae33303a5b9&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Pozzo-22/Optimization4Ai_Project",
+    "accountId": "903c132f-29e2-456a-bed6-1fc13edc9b5a"
   }
-}</component>
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.8266099695985099" />
-      <entry key="MS500" value="3.1930484528948586" />
-      <entry key="S2" value="3.919756464199184" />
-      <entry key="S5" value="4.817061285075707" />
-      <entry key="S10" value="5.606556636956827" />
-      <entry key="S30" value="6.44416537149897" />
-      <entry key="S60" value="6.708701971420234" />
-      <entry key="M2" value="6.850837933994841" />
-      <entry key="M5" value="6.941904853002211" />
-      <entry key="M10" value="7.090429951518607" />
-      <entry key="M15" value="7.423809878438803" />
-      <entry key="M30" value="8.622164148596536" />
-      <entry key="H1" value="10.1244208419918" />
-      <entry key="H2" value="11.33069535863905" />
-      <entry key="H4" value="12.097689299652655" />
-      <entry key="D1" value="12.839251667297113" />
-      <entry key="W1" value="12.976768521604422" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000000000001" />
+      <entry key="S2" value="1.0002746457916394" />
+      <entry key="S5" value="1.0687768202237597" />
+      <entry key="S10" value="1.455141440596454" />
+      <entry key="S30" value="3.6460426289904606" />
+      <entry key="S60" value="7.493212465739349" />
+      <entry key="M2" value="13.073609971413605" />
+      <entry key="M5" value="21.558908949671224" />
+      <entry key="M10" value="32.19853278513171" />
+      <entry key="M15" value="40.751822732036" />
+      <entry key="M30" value="56.05234195640408" />
+      <entry key="H1" value="68.50732202907264" />
+      <entry key="H2" value="76.77228250414039" />
+      <entry key="H4" value="81.60219933425746" />
+      <entry key="D1" value="86.05699420046133" />
+      <entry key="W1" value="86.86416610878663" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="2.1812586621005295E-262" />
+      <entry key="MS500" value="4.653089797060445E-53" />
+      <entry key="S2" value="8.259150090289999E-14" />
+      <entry key="S5" value="5.8448604073668514E-6" />
+      <entry key="S10" value="0.0024176146110095487" />
+      <entry key="S30" value="0.13421334195355505" />
+      <entry key="S60" value="0.36635139853788407" />
+      <entry key="M2" value="0.6053543899190713" />
+      <entry key="M5" value="0.8415546656773437" />
+      <entry key="M10" value="1.0577749078260972" />
+      <entry key="M15" value="1.221701241587137" />
+      <entry key="M30" value="1.5022957151143634" />
+      <entry key="H1" value="1.7149863093134625" />
+      <entry key="H2" value="1.8469931945211724" />
+      <entry key="H4" value="1.9206632572493312" />
+      <entry key="D1" value="1.9863646492623943" />
+      <entry key="W1" value="1.99804173124359" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.7565662015887407" />
-      <entry key="MS500" value="3.1402159816257713" />
-      <entry key="S2" value="3.87855709780308" />
-      <entry key="S5" value="4.749540727224861" />
-      <entry key="S10" value="5.546491221771704" />
-      <entry key="S30" value="6.414333032471441" />
-      <entry key="S60" value="6.692200063682037" />
-      <entry key="M2" value="6.8421579925077936" />
-      <entry key="M5" value="6.938303095572072" />
-      <entry key="M10" value="7.088063346101537" />
-      <entry key="M15" value="7.421229101649682" />
-      <entry key="M30" value="8.619032358839638" />
-      <entry key="H1" value="10.121694149710171" />
-      <entry key="H2" value="11.32886513653488" />
-      <entry key="H4" value="12.09662565090836" />
-      <entry key="D1" value="12.83905044717178" />
-      <entry key="W1" value="12.976739141387991" />
+      <entry key="MS100" value="1.063574743492994E-15" />
+      <entry key="MS500" value="0.0010124034189647752" />
+      <entry key="S2" value="0.17856231802348752" />
+      <entry key="S5" value="0.5610382553098728" />
+      <entry key="S10" value="1.1336141686114782" />
+      <entry key="S30" value="3.609910593400548" />
+      <entry key="S60" value="7.7329173843049706" />
+      <entry key="M2" value="13.588061662886215" />
+      <entry key="M5" value="22.34974500958733" />
+      <entry key="M10" value="33.22605638088864" />
+      <entry key="M15" value="41.95126942313691" />
+      <entry key="M30" value="57.54109226635333" />
+      <entry key="H1" value="70.21400623750164" />
+      <entry key="H2" value="78.61444654440582" />
+      <entry key="H4" value="83.5202169273662" />
+      <entry key="D1" value="88.04287881064243" />
+      <entry key="W1" value="88.86213819930019" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -131,7 +134,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
       </set>
     </attachedChunks>
   </component>
@@ -142,6 +145,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796332766039</updated>
+      <workItem from="1797346522787" duration="2024000" />
     </task>
     <task id="LOCAL-00001" summary="Notebook with the project.">
       <option name="closed" value="true" />
